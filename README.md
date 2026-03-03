@@ -1,14 +1,14 @@
-# 🏃‍♂️ Running Performance Predictor
+# Running Performance Predictor
 
 A Machine Learning web application built with Streamlit to predict a runner's pace based on various physiological and environmental metrics.
 
-## 📌 Project Overview
+## Project Overview
 Predicting running pace accurately helps athletes and coaches optimize training plans and race strategies. This application utilizes a **Random Forest Regressor** model to estimate a runner's pace by analyzing key features such as:
 - **Distance**
 - **Heart Rate**
 - **Elevation**
 
-## 📂 Project Structure
+## Project Structure
 ```text
 RunningPerform/
 ├── data/
